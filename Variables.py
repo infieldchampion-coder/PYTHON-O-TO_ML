@@ -31,3 +31,13 @@ x = 5
 y = "Hamza"
 print(type(x))
 print(type(y))
+
+
+# Same value can be asign in avariables 
+a=b=c=30
+print(a,b,c)
+
+
+# Assigning mutipule values to multiple variables in one line 
+d,e,f=10,20,30
+print(d,e,f)
