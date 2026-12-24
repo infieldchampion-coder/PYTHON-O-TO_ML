@@ -12,3 +12,4 @@ HAMZA=input("Enter your name: ") # its for the input of the program from the con
       if U are the beginner in python then you 
           need to write the code by your own  and no 
               need to write complex code in the first attempt'''
+
